@@ -15,5 +15,3 @@ Kein Konto, keine Werbung, kein Tracking und keine Berechtigungen. Die App erheb
 
 OPEN SOURCE
 PhantomFund ist freie Software unter der MIT-Lizenz: https://github.com/ngagesdk/PhantomFund
-
-PhantomFund ist ein Community-Projekt und steht in keiner Verbindung zu Nokia oder HMD Global. N-Gage ist eine Marke des jeweiligen Inhabers.
