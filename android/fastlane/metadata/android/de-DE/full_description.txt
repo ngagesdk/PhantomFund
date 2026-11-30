@@ -1,0 +1,19 @@
+PhantomFund ist ein kleines Dankeschön an alle, die die Phantom-Projekte unterstützen.
+
+PhantomLink bringt den Bluetooth-Mehrspielermodus klassischer Nokia-N-Gage-Spiele wieder ins Internet, und PhantomKingdom ist sein Schwesterprojekt. Beide sind kostenlos und Open Source. PhantomFund ist dazu da, danke zu sagen und es einfach zu machen, ihre Entwicklung und Pflege mitzufinanzieren.
+
+WAS DRIN IST
+• Ein Dankeschön an alle, die die Projekte unterstützen
+• Links zu GitHub Sponsors, Buy Me a Coffee und Ko-fi, mit einem Tippen erreichbar
+Das ist alles. Nichts einzurichten, nichts zu lernen.
+
+SO FUNKTIONIERT DIE UNTERSTÜTZUNG
+Die Links öffnen sich im Browser. Jede Unterstützung läuft über GitHub Sponsors, Buy Me a Coffee oder Ko-fi zu deren eigenen Bedingungen. Die App selbst wickelt keine Zahlungen ab und schaltet nichts frei: PhantomFund, PhantomLink und PhantomKingdom sind für alle kostenlos, ob du etwas beiträgst oder nicht.
+
+DATENSCHUTZ
+Kein Konto, keine Werbung, kein Tracking und keine Berechtigungen. Die App erhebt keine Daten.
+
+OPEN SOURCE
+PhantomFund ist freie Software unter der MIT-Lizenz: https://github.com/ngagesdk/PhantomFund
+
+PhantomFund ist ein Community-Projekt und steht in keiner Verbindung zu Nokia oder HMD Global. N-Gage ist eine Marke des jeweiligen Inhabers.
